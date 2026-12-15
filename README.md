@@ -86,3 +86,7 @@ runs `.github/workflows/build.yml`, which builds both and attaches them to the r
 ## Licence
 
 MIT. Use it, change it, no warranty. Keep a copy of your saves somewhere else too.
+
+## Disclaimer
+
+No Generative AI or AI was used in this project. Human Powered all the way.
